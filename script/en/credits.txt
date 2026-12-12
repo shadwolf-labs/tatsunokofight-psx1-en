@@ -1,0 +1,255 @@
+# Staff roll (piece 380, pictures _10.._25). One line per line; "> " = indented (names), "= " = centred
+# heading, empty = gap, "---" = start the next strip (placed as in the Japanese roll). tools/credits.py packs the lines into the 16 strips in order (a line never crosses a
+# strip). Name readings marked (?) in docs/DECISIONS.md are guesses for the user to check.
+= CAST
+
+= Lightning Volter
+Volter (Battering)
+> Shin-ichiro Miki
+Neon
+> Kumiko Yokote
+Colonel Karochi
+> Yoku Shioya
+Rose Leisen
+> Nachi Nozawa
+
+= Science Ninja Team
+= Gatchaman
+Ken the Eagle
+> Katsuji Mori
+Joe the Condor
+> Isao Sasaki
+Jun the Swan
+> Kazuko Sugiyama
+---
+Jinpei the Swallow
+> Yoku Shioya
+Berg Katse
+> Hiroshi Kitazawa
+
+= Neo-Human Casshan
+Casshan (Tetsuya Azuma)
+> Ikuo Nishikawa
+Luna Kozuki
+> Emiko Tsukada
+Braiking Boss
+> Kenji Utsumi
+Friender
+> Kenji Kuga
+
+= Hurricane Polimar
+Polimar (Takeshi Yoroi)
+> Kazuyuki Sogabe
+Teru Nanba
+> Akiko Hiramatsu
+---
+Astral Chameleon
+> Takeshi Aono
+Typhoon Horamar
+> Takeshi Aono
+
+= Tekkaman
+= the Space Knight
+Tekkaman (Joji Minami)
+> Katsuji Mori
+Andro Umeda
+> Nachi Nozawa
+Space Emperor Dobrai
+> Takeshi Kuwabara
+
+= Others
+Andro Army,
+Galactor members
+> Kenji Kuga
+> Atsushi Kakehashi
+> Nobuyuki Kobushi
+> Takushi Matsumoto
+---
+Narration
+> Kenji Utsumi
+Announcer
+> Isao Sasaki
+
+---
+= STAFF
+Producers
+> Masatoshi Yui
+> Masahiro Yoshida
+Assistant Producer
+> Shinsuke Kasahara
+Animation Directors
+> Tadakazu Iguchi
+> Daijiro Sakamoto
+Key Animation
+> Tamotsu Tanaka
+> Tomoharu Nakao
+> Hideyuki Hamada
+> Eiichi Tokura
+> Yuichiro Araki
+> Tadakazu Iguchi
+Production Assistance
+> Mouse
+
+---
+Character Design & Illustration (Volter)
+> Roberto Ferrari
+Director, Storyboards, Episode Direction
+> Akiyuki Shinbo
+Script
+> Hiroaki Kitajima
+Art Director
+> Junichi Azuma
+Art, Backgrounds
+> Yoichi Nango
+Animation Directors
+> Shigeki Kuhara (Opening)
+> Noriaki Tetsura (Volter)
+> Masahiro Yamane (Volter ending)
+Key Animation
+> Sakyo Katayama
+> Akio Watanabe
+> Masahiro Yamane
+Key Animation Assistance
+> Tomihiko Okubo
+> Zero G Room
+---
+Colour Design, Checking
+> Kazuko Kiriyama
+In-between Animation
+> Anime Totoro
+> Zero G Room
+> Animation Do
+> Studio Ado
+> Mouse
+> JCF
+> Kazuko Kiriyama
+> Junichi Taniguchi
+Ink and Paint
+> Animental Studio
+> Akihiro Watanabe
+> Masahiro Yokoyama
+> Takuya Shibata
+> Kiyotaka Suzuki
+> Masaki Sano
+> Yuko Sato
+---
+> Kyoto Animation
+> RADIX Digital Room
+> Ad Cosmo
+> T2 Studio
+Director of Photography
+> Masahiko Yokoyama
+Editing
+> Kazuhiko Seki
+> JAY Film
+3D Production, 2D Effects
+(Opening, ending,
+interludes)
+> Takashi Nakajima
+2D Effects (Volter)
+> Masahiko Matsuyama
+Volter Logo Design
+> Kazumasa Wakasa
+Interlude Movies
+> Brain
+> Takaya Ibira
+Animation Producer
+> Shoichi Yoshida
+---
+Production Desk
+> Hiromitsu Goto
+Movie Production
+> Tatsunoko VCR
+Artwork Design
+> Intac Inc.
+Motion Capture
+> Burn House Effect Inc.
+> Satoshi Uetake
+> Kinuyo Yoshizawa
+
+---
+= TAKARA CO., LTD.
+Senior Executive Producer
+> Keita Sato
+Executive Producer
+> Nobuyuki Okude
+Head
+> Shinichi Suzuki
+Vice Director
+> Kozo Itagaki
+Marketing Producer
+> Masahiro Iwasaki
+Marketing
+> Katsuya Torihama
+> Gotaro Osa
+---
+Advertising
+> Yu Aoki
+Producers
+> Takeshi Ikegami
+> Norihiro Hayasaka
+Takara Special Thanks
+> Atsushi Matsumoto
+> Hiroshi Yamazaki
+> Takao Sato
+> Mutsumi Nakamura
+> Mari Suzuki
+> Shunichi Okusa
+> Akihiko Kimura
+= AND
+= TAKARA ALL STAFF
+
+---
+= Electronics Application Inc.
+Production Manager
+> Kazuhiro Yamauchi
+Designers
+> Raitaro Furuki
+> Kamekichi Kameda
+> Tomonori Nagakubo
+
+---
+= CUBE Inc.
+Music Production
+> Chuji Nagaoka
+> Yoshiaki Kubodera
+> Noboru Iwata
+> Junzo Tanigami
+> Yoshifumi Iwata
+
+---
+= TAG Co., Ltd.
+Planner
+> Nobukazu Itabashi
+Main Frame Program
+> Chel
+Sub Frame Program
+> Masayuki Namiki
+Assistant Program
+> Takashi Hayashi
+Key Animation, Storyboards
+> Tsuyoshi Sugitani
+> Kiminobu Yamagata
+Designers
+> Tsuyoshi Sugitani
+> Yumi Futakawa
+---
+> Kenichi Kushida
+> Sachiko Akita
+> Daisuke Shimada
+> Kiminobu Yamagata
+
+---
+Special Thanks
+> Eiichiro Koda
+> Masahiro Sato
+> Shuichi Kurosawa
+> Masaaki Kurokawa
+> Miyuki Noguchi
+> Yumiko Suzuki
+> Chiharu Nakamura
+> Hirotomi Karasawa
+> Emi Hirose
+> Toshihiro Iguchi
+> Seiji Mori
+> Honey-chan

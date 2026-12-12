@@ -1,0 +1,254 @@
+{
+ "_note": "Story movie subtitles: [start s, end s, English]. 15 frames a second. Movie numbers: 12 MA01 prologue, 13 MA02 Volter, 14 MA03, 15 MA04 ending. Not subtitled: songs (*_OP/*_ED, TATU_OP). The AI_* name shouts get a second, quoted line under the logo caption while they are heard (user, 2026-12-11), unless the shout is the caption itself (Volter).",
+ "_titles": "Captions for the Japanese series logos burned into the song movies and the short logo clips (DECISIONS.md 2026-12-10).",
+ "0": [
+  [
+   86.0,
+   91.5,
+   "TATSUNOKO FIGHT"
+  ]
+ ],
+ "2": [
+  [
+   8.0,
+   14.0,
+   "Science Ninja Team Gatchaman"
+  ]
+ ],
+ "4": [
+  [
+   17.0,
+   25.0,
+   "Neo-Human Casshan"
+  ]
+ ],
+ "6": [
+  [
+   3.0,
+   15.0,
+   "Hurricane Polimar"
+  ]
+ ],
+ "8": [
+  [
+   8.0,
+   16.0,
+   "Tekkaman: The Space Knight"
+  ]
+ ],
+ "10": [
+  [
+   3.0,
+   14.0,
+   "Lightning-Fast Volter"
+  ]
+ ],
+ "16": [
+  [
+   1.0,
+   1.2,
+   "Science Ninja Team Gatchaman"
+  ],
+  [
+   1.2,
+   2.5,
+   "Science Ninja Team Gatchaman\n\"Gatchaman!\""
+  ],
+  [
+   2.5,
+   5.2,
+   "Science Ninja Team Gatchaman"
+  ]
+ ],
+ "17": [
+  [
+   1.0,
+   7.8,
+   "Neo-Human Casshan"
+  ]
+ ],
+ "18": [
+  [
+   0.0,
+   1.0,
+   "\"Hurricane!\""
+  ],
+  [
+   1.0,
+   2.5,
+   "Hurricane Polimar\n\"Hurricane!\""
+  ],
+  [
+   2.5,
+   7.0,
+   "Hurricane Polimar"
+  ]
+ ],
+ "19": [
+  [
+   1.0,
+   5.0,
+   "Tekkaman: The Space Knight"
+  ]
+ ],
+ "20": [
+  [
+   0.5,
+   4.5,
+   "Lightning-Fast Volter"
+  ]
+ ],
+ "12": [
+  [
+   0.9,
+   5.6,
+   "In the distant future, human science at last\nperfected the Salvation System..."
+  ],
+  [
+   5.6,
+   10.6,
+   "...a system that made it possible\nto transcend time and space."
+  ],
+  [
+   11.1,
+   15.4,
+   "But the system brought about\nan unforeseen disaster."
+  ],
+  [
+   16.4,
+   19.8,
+   "It opened a gate to another dimension,\nwhere demons and monsters run rampant..."
+  ],
+  [
+   19.8,
+   23.2,
+   "...the Jaraizer Empire!"
+  ],
+  [
+   23.5,
+   27.7,
+   "Operation Dark Inferno... commence!"
+  ],
+  [
+   28.4,
+   32.6,
+   "The Demon King Dokusaiber used a device\nthat leaps through time and space..."
+  ],
+  [
+   32.6,
+   37.3,
+   "...to invade the parallel worlds,\nwhere all kinds of evil armies hold sway."
+  ],
+  [
+   38.3,
+   42.2,
+   "But there was something\nDokusaiber did not know."
+  ],
+  [
+   43.2,
+   50.7,
+   "In the parallel worlds there were superheroes\nwho fight to protect freedom and peace!"
+  ]
+ ],
+ "13": [
+  [
+   0.7,
+   2.3,
+   "Volter, look at that!"
+  ],
+  [
+   2.5,
+   5.5,
+   "Are there no superheroes in that world?"
+  ],
+  [
+   6.0,
+   9.3,
+   "Only one human being\ncan save that world..."
+  ],
+  [
+   9.7,
+   14.0,
+   "...you, who can freely cross\nthe walls of time and space."
+  ],
+  [
+   15.3,
+   16.7,
+   "Well, so it seems."
+  ],
+  [
+   17.0,
+   19.0,
+   "Dimension Diving!"
+  ]
+ ],
+ "14": [
+  [
+   0.8,
+   6.9,
+   "Thanks to the superheroes, the evil armies\nand the Jaraizer Empire's troops were defeated."
+  ],
+  [
+   7.2,
+   11.4,
+   "But Operation Dark Inferno\nhad not failed."
+  ],
+  [
+   11.9,
+   16.6,
+   "For the true aim of the Demon King Dokusaiber\nwas to use the evil armies..."
+  ],
+  [
+   16.6,
+   21.4,
+   "...to create a vast amount\nof negative energy."
+  ],
+  [
+   21.7,
+   27.2,
+   "Dokusaiber even summoned the Four Kings\nof Evil from the parallel worlds."
+  ],
+  [
+   27.6,
+   32.4,
+   "Against the strengthened Jaraizer Empire,\nVolter is pushed to the brink."
+  ],
+  [
+   32.5,
+   36.6,
+   "But just when all seemed lost for Volter..."
+  ],
+  [
+   36.6,
+   41.0,
+   "...four superheroes rushed to his side\nfrom the parallel worlds!"
+  ]
+ ],
+ "15": [
+  [
+   0.8,
+   7.2,
+   "Thanks to the superheroes, the Four Kings\nof Evil fell, and so did the Jaraizer Empire."
+  ],
+  [
+   7.4,
+   15.2,
+   "The heroes vowed to keep fighting evil,\nand each returned to their own world."
+  ],
+  [
+   15.7,
+   21.9,
+   "But the Demon King Dokusaiber fled to another\ndimension. He will surely strike again."
+  ],
+  [
+   21.9,
+   26.0,
+   "To protect the freedom and peace\nof the people from his evil clutches..."
+  ],
+  [
+   26.0,
+   30.5,
+   "Shine! Blaze!\nLightning-Fast Volter!"
+  ]
+ ]
+}

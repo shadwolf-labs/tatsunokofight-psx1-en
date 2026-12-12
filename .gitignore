@@ -1,0 +1,25 @@
+# Original disc and test discs: never commit
+*.bin
+*.cue
+*.img
+*.iso
+*.xdelta
+*.xdelta.tmp
+/test_*/
+# Anything extracted from the disc, and analysis output (dumps, screenshots, audio, transcripts)
+/work/
+/captures/
+/out/
+# Emulator files: BIOS, memory cards, save states
+*.mcd
+*.mcr
+*.sav
+*.sstate
+scph*.bin
+# Python caches
+__pycache__/
+# The game's Japanese text: the script spreadsheet and the full script files (script/en/ has the English only)
+/script/*.xlsx
+/script/ja/
+# Our own font data
+!/tools/fonts/*.bin

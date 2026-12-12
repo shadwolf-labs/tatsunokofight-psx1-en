@@ -1,0 +1,146 @@
+# NAME (work/layout picture)	English (| = new line)	logo.py options
+# VS screen name logos (pieces 236-251; table groups 38 and 39 share the pictures)
+226_38_236_01	KEN THE EAGLE	
+226_38_237_01	JUN THE SWAN	
+226_38_238_01	BERG KATSE	
+226_38_239_01	CASSHAN	
+226_38_240_01	LUNA KOZUKI	
+226_38_241_01	BRAIKING BOSS	fill=5,c2=15,c1=1
+226_38_242_01	POLIMAR	
+226_38_243_01	TERU	
+226_38_244_01	ASTRAL|CHAMELEON	
+226_38_245_01	TEKKAMAN	
+226_38_246_01	ANDRO UMEDA	
+226_38_247_01	DOBRAI	shadow=2;2
+226_38_248_01	VOLTER	
+226_38_249_01	NEON	
+226_38_250_01	KAROCHI	
+226_38_251_01	ROSE LEISEN	
+# Character select name sheets (piece 215): 2 columns x 8 rows
+224_31_215_10	KEN THE EAGLE	box=1;1;110;30
+224_31_215_10	JUN THE SWAN	box=1;33;110;30
+224_31_215_10	BERG KATSE	box=1;65;110;30
+224_31_215_10	CASSHAN	box=1;97;110;30
+224_31_215_10	LUNA KOZUKI	box=1;129;110;30
+224_31_215_10	BRAIKING BOSS	box=1;161;110;30
+224_31_215_10	POLIMAR	box=1;193;110;30
+224_31_215_10	TERU	box=1;225;110;30
+224_31_215_10	ASTRAL|CHAMELEON	box=113;1;110;30,track=1
+224_31_215_10	TEKKAMAN	box=113;33;110;30
+224_31_215_10	ANDRO UMEDA	box=113;65;110;30
+224_31_215_10	DOBRAI	box=113;97;110;30
+224_31_215_10	VOLTER	box=113;129;110;30
+224_31_215_10	NEON	box=113;161;110;30
+224_31_215_10	KAROCHI	box=113;193;110;30
+224_31_215_10	ROSE LEISEN	box=113;225;110;30
+224_31_215_11	KEN THE EAGLE	box=0;0;96;24
+224_31_215_11	JUN THE SWAN	box=0;24;96;24
+224_31_215_11	BERG KATSE	box=0;48;96;24
+224_31_215_11	CASSHAN	box=0;72;96;24
+224_31_215_11	LUNA KOZUKI	box=0;96;96;24
+224_31_215_11	BRAIKING BOSS	box=0;120;96;24
+224_31_215_11	POLIMAR	box=0;144;96;24
+224_31_215_11	TERU	box=0;168;96;24
+224_31_215_11	ASTRAL CHAMELEON	box=96;0;96;24,sq=0.4,track=1
+224_31_215_11	TEKKAMAN	box=96;24;96;24
+224_31_215_11	ANDRO UMEDA	box=96;48;96;24
+224_31_215_11	DOBRAI	box=96;72;96;24
+224_31_215_11	VOLTER	box=96;96;96;24
+224_31_215_11	NEON	box=96;120;96;24
+224_31_215_11	KAROCHI	box=96;144;96;24
+224_31_215_11	ROSE LEISEN	box=96;168;96;24
+# Fight name sprites (KO / win plate), compressed bank in the program (tools/spr.py)
+SPR:0	KEN THE EAGLE	
+SPR:1	JUN THE SWAN	
+SPR:2	BERG KATSE	
+SPR:3	CASSHAN	
+SPR:4	LUNA KOZUKI	
+SPR:5	BRAIKING BOSS	
+SPR:6	POLIMAR	
+SPR:7	TERU	
+SPR:8	ASTRAL CHAMELEON	
+SPR:9	TEKKAMAN	
+SPR:10	ANDRO UMEDA	
+SPR:11	DOBRAI	
+SPR:12	VOLTER	
+SPR:13	NEON	
+SPR:14	KAROCHI	
+SPR:15	ROSE LEISEN	
+# Series logos (piece 217 _42-_46: team select, story); subtitle band first, then the main name below it
+226_36_217_42	SCIENCE NINJA TEAM	box=0;0;140;14,align=r,fill=1,c1=12,c2=-
+226_36_217_42	GATCHAMAN	box=0;14;140;34
+226_36_217_43	NEO-HUMAN	box=0;0;140;14,maxol=1
+226_36_217_43	CASSHAN	box=0;14;140;34
+226_36_217_44	VOLTER	box=56;21;72;13,bg=3,fill=5,c1=4,c2=-,track=1,clear=4;5;12
+226_36_217_45	HURRICANE	box=0;0;140;14,maxol=1
+226_36_217_45	POLIMAR	box=0;14;140;34,fill=12
+226_36_217_46	SPACE KNIGHT	box=0;0;140;15,maxol=1
+226_36_217_46	TEKKAMAN	box=0;15;140;33
+# VS mode select (piece 286)
+222_28_286_05	2P FREE BATTLE	
+222_28_286_06	2P TEAM BATTLE	
+# Gallery menu bars (piece 229)
+225_33_229_26	TATSUNOKO FIGHT OP MOVIE	
+225_33_229_27	FINAL OP/ED MOVIE	
+225_33_229_28	GATCHAMAN OP MOVIE	
+225_33_229_29	GATCHAMAN ED MOVIE	
+225_33_229_30	CASSHAN OP MOVIE	
+225_33_229_31	CASSHAN ED MOVIE	
+225_33_229_32	POLIMAR OP MOVIE	
+225_33_229_33	POLIMAR ED MOVIE	
+225_33_229_34	TEKKAMAN OP MOVIE	
+225_33_229_35	TEKKAMAN ED MOVIE	
+225_33_229_36	VOLTER OP MOVIE	
+225_33_229_37	VOLTER ED MOVIE	
+225_33_229_40	GATCHAMAN GALLERY	
+225_33_229_41	CASSHAN GALLERY	
+225_33_229_42	POLIMAR GALLERY	
+225_33_229_43	TEKKAMAN GALLERY	
+225_33_229_44	VOLTER GALLERY	
+225_33_229_45	OTHER GALLERY	
+# Gallery character list (229_51: left column x 0-95, right x 96-159; 'others'/'QUIT' kept) and series list (229_52)
+225_33_229_51	Ken the Eagle	box=0;0;95;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Casshan	box=0;15;95;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Polimar	box=0;31;95;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Tekkaman	box=0;47;95;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Volter	box=0;63;95;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Jun the Swan	box=0;80;95;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Luna & Friender	box=0;95;95;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Teru	box=0;112;95;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Andro Umeda	box=0;128;95;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Neon	box=0;144;95;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Berg Katse	box=96;0;64;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Braiking Boss	box=96;15;64;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	A. Chameleon	box=96;31;64;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Dobrai	box=96;47;64;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Karochi	box=96;63;64;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_51	Rose Leisen	box=96;80;64;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_52	Gatchaman	box=0;0;64;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_52	Casshan	box=0;15;64;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_52	Polimar	box=0;31;64;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_52	Tekkaman	box=0;47;64;11,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+225_33_229_52	Volter	box=0;64;64;10,font=small,shadow=1;1,c1=2,fill=11,dy=0,clear=1;2;3;4;5;6;7;8;9;10;11;12
+# Gallery thumbnails with opening-movie titles (piece 229)
+225_33_229_06	TATSUNOKO|FIGHT	box=2;20;60;22,bg=15,fill=2,c1=6,c2=-
+225_33_229_08	GATCHAMAN	box=2;30;60;16,inpaint=7;8;9,fill=9,c1=15,c2=-
+225_33_229_10	CASSHAN	box=3;24;58;16,inpaint=1;2;5,fill=2,c1=1,c2=-
+225_33_229_12	HURRICANE|POLIMAR	box=1;12;62;44,inpaint=3;4;5;6;7,fill=4,c1=6,c2=-
+225_33_229_14	SPACE KNIGHT	box=2;2;60;21,inpaint=10;11;15,fill=10,c1=5,c2=-
+225_33_229_14	TEKKAMAN	box=2;24;60;26,inpaint=2;3;4;10,fill=3,c1=10,c2=-
+# Win screen name logos (pieces 253-268, roster order)
+228_41_253_01	KEN THE EAGLE	
+228_42_254_01	JUN THE SWAN	
+228_43_255_01	BERG KATSE	
+228_44_256_01	CASSHAN	
+228_45_257_01	LUNA KOZUKI	
+228_46_258_01	BRAIKING BOSS	fill=5,c2=15,c1=1
+228_47_259_01	POLIMAR	
+228_48_260_01	TERU	
+228_49_261_01	ASTRAL|CHAMELEON	
+228_50_262_01	TEKKAMAN	
+228_51_263_01	ANDRO UMEDA	
+228_46_264_01	DOBRAI	shadow=2;2
+228_53_265_01	VOLTER	
+228_44_266_01	NEON	
+228_49_267_01	KAROCHI	
+228_46_268_01	ROSE LEISEN	

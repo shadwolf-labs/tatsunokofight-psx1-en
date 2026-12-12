@@ -1,0 +1,183 @@
+# PIECE	PAGE	English (| = new line; max 3 lines of 190 px, help pages 2 lines). Japanese: script/ja/pages.tsv
+# Config help (CONFIG menu, piece 230, 2 lines)
+230	0	Change the layout of the attack|buttons used in battle.
+230	1	Change the time limit|for one round.
+230	2	Change the number of rounds|in one match.
+230	3	Change how strong the|computer opponent is.
+230	4	Change the TV sound output.
+230	5	Make character select simpler.
+230	6	Skip the win/lose screen.
+230	7	Skip the VS screen.
+230	8	The Tatsunoko Fighting Gauge|is always full.
+230	9	Assign special moves and super|moves to buttons.
+230	10	Set the vibration of the|analog controller.
+230	11	Reset all settings to|their defaults.
+230	12	Save data automatically.
+230	13	Save data.
+230	14	Load data.
+# Win screens (253-268, one piece per fighter in roster order)
+253	0	That's the power of the|Science Ninja Team!
+253	1	Pull yourself together, Jun!
+253	2	Galactor's evil deeds|end here!!
+253	3	Get up! Once more!
+254	0	I may not look it, but I'm|in the Science Ninja Team!
+254	1	What's wrong, Ken?!
+254	2	Curse you...|Curse you, Gatchaman!
+254	3	And you call that justice?
+255	0	Don't underestimate me!
+255	1	Oh-ho-ho-ho-ho!!
+255	2	Impudent little girl!!
+255	3	A hero? How feeble!
+256	0	Is this...|my power?
+256	1	Luna! Are you all right?!
+256	2	Braiking Boss!!|Your ambitions|end here!!
+256	3	Finished already?|Then I'm moving on...
+257	0	We won,|Friender!
+257	1	Get up!|The fight's just starting!
+257	2	Guh!!|...How could I...!
+257	3	I'm sorry...
+258	0	My Andro Army|knows no defeat!
+258	1	This is the end...|Foolish creature!
+258	2	Kozuki's daughter...|Merely human after all.
+258	3	That tickles!!
+259	0	Hooooooh...
+259	1	(I told you not to|push yourself...)
+259	2	...It's not|your fault.
+259	3	My Hurricane Fist style|is the strongest!
+260	0	How's that? I'm strong, huh?!
+260	1	Time for a new star!!|Just kidding!
+260	2	Eek! Lucky!!
+260	3	Sooorry!|Was I too strong?
+261	0	Kekekeke...|Now the real fun begins!
+261	1	Look!|I've avenged you!
+261	2	Now I'm the strongest!!
+261	3	Our grudge... you're not|enough to settle it!
+262	0	I can't afford to lose!
+262	1	Andro...
+262	2	So this is the|true form of Space|Emperor Dobrai?
+262	3	With power like that,|you can't protect Earth!
+263	0	Hey, hey...|Over already?
+263	1	Joji, is that all|an Earthling's got?
+263	2	I won!
+263	3	Every last Earthling|is way too weak...
+264	0	I won't fall behind|the likes of you.
+264	1	It seems you don't know|how to use Tech Set.
+264	2	It seems you don't know|how to use Tech Set.
+264	3	Trash!!
+265	0	Come back when|you're ready...
+265	1	...Let's go.
+265	2	Where is Dokusaiber?!
+265	3	Pull yourself together!|Call yourself a hero?!
+266	0	You won't catch me|with moves like that!
+266	1	You won't catch me|with moves like that!
+266	2	At last, I've cornered you!
+266	3	You're this world's|hero? You're kidding,|right?
+267	0	Weakling! Die here!
+267	1	Hya-hya-hya!|This is the end!
+267	2	Hya-hya-hya!|This is the end!
+267	3	So "justice" just|means "weak"?
+268	0	That is all...
+268	1	Now the nuisance is gone!
+268	2	Now the nuisance is gone!
+268	3	Come at me|any time you like!
+# Story dialogue (339-359)
+339	0	You... who are you?!
+339	1	Ee-hee-hee-hee! I am|Colonel Karochi of the|Jaraizer Empire!
+339	2	Anyone who stands in the|way of Operation Dark|Inferno will be destroyed!
+340	0	You did it, Big Brother!
+340	1	Still, it's no time to|celebrate! That "Operation|Dark Inferno" he mentioned...
+340	2	I don't like the sound of it.
+340	3	Yeah. I've got a bad|feeling about this...
+341	0	Ken! We just got word|from Dr. Nambu.
+341	1	A monster calling itself|Astral Chameleon has|appeared in Asham!
+341	2	Galactor or not, we fight|any enemy who threatens|the peace!
+342	0	So this is|Galactor's hideout...
+342	1	We finally made it...
+342	2	Berg Katse...|Today we settle this|once and for all!
+343	0	He was... a mutant?!
+343	1	Like you're human|yourself!
+343	2	Who... what are you?!
+343	3	Ee-hee-hee-hee! I am|Colonel Karochi of the|Jaraizer Empire!
+343	4	Whoever gets in the way|of Operation Dark Inferno,|I'll destroy them!
+344	0	Casshan!|What was that|monster?!
+344	1	I don't know... but it seems|the Andro Army isn't|our only enemy...
+345	0	Let's go, Friender!
+345	1	Arooo!
+346	0	Android or not...|you're no match for the|Hurricane Fist style!
+347	0	The Andro Army,|and Galactor...
+347	1	Their numbers and power|are far beyond the|villains we've faced!
+347	2	Tch! What a busybody!
+347	3	Who goes there?!|Name yourself!
+347	4	Ee-hee-hee-hee!|I am Colonel Karochi of|the Jaraizer Empire!
+347	5	Whoever gets in the way|of Operation Dark Inferno,|I'll destroy them!
+348	0	The villains appearing,|and Operation Dark Inferno...
+348	1	There must be some|connection between them...
+349	0	Polimar!|We've got trouble!
+349	1	What is it, Chief Kuruma?
+349	2	The Chameleon gang's boss is|running wild! Hurry up and|take him down!
+349	3	But be careful! They say his|body is possessed by the|grudges of villains!
+349	4	No matter who|my enemy may be...|I'll crush evil with my fists!
+350	0	Joji... Astral Chameleon|was a human being|all along...
+350	1	No way! A human who|sold his soul|to Waldaster?!
+351	0	Looks like those androids|weren't working for|Waldaster after all...
+351	1	Then was Astral Chameleon|acting of his own|free will, too?!
+352	0	So Galactor were humans too!|Has pollution corrupted|people's hearts as well?
+352	1	Ee-hee-hee-hee!|Humans are such|feeble creatures!
+352	2	You...|are you Waldaster?!
+352	3	I am Colonel|Karochi of the|Jaraizer Empire!
+352	4	For getting in the way|of Operation Dark Inferno,|you will be executed!
+353	0	Could it be that|all these incidents...|were that Operation
+353	1	Dark Inferno he talked|about?!
+353	2	We'll find that out|later... Radar has|picked up Waldaster's
+353	3	space fleet!
+353	4	All right...|Blue Earth, launch!
+354	0	Our first enemy... is the|villainous star cluster that|rules the Australian continent:
+354	1	Waldaster, and its|space emperor, Dobrai!
+355	0	Your next opponent...|is a monster possessed by|the grudges of villains,
+355	1	Astral Chameleon! Head|for the African continent|right away!
+355	2	Right!
+355	3	Wheel... JUMP!
+356	0	Next, head for the|European continent!
+356	1	Isn't that where...
+356	2	Yes. It's ruled by|the Andro Army!
+356	3	Which means...|Braiking Boss is|my opponent!
+356	4	Wheel... JUMP!
+357	0	Androids, all right...|That was pretty tough.
+357	1	No time to rest! Strike the|secret society that rules|the North American continent:
+357	2	Galactor!
+357	3	The target...|is Berg Katse!
+357	4	Wheel... JUMP!
+358	0	Only the Jaraizer Empire|is left!
+358	1	Tch...|Don't get cocky!
+358	2	Saves me the trouble of|looking for you...|Karochi!
+358	3	How dare you get in the way|of Operation Dark Inferno!
+358	4	I'll send you to|hell-l-l-l-l!
+358	5	That's my|line-e-e-e!
+359	0	Mission complete!|Returning to base|at once!
+359	1	Heh heh heh...|Don't think you've won...|Volter!
+# Stage narration (360-378, 288x64 px, 4 lines of 286 px)
+360	0	The Science Ninja Team Gatchaman fights|the evil secret society Galactor! On|Dr. Nambu's orders, they went to look into|a strange aurora, likely Galactor's work.
+360	1	But what lay in wait for the Science|Ninja Team was an unknown enemy!
+361	0	Their hunch was right! A band of aliens|bent on wiping out humanity suddenly|came flying to Earth!
+362	0	The Science Ninja Team raced at once|to Asham in the God Phoenix!
+363	0	Gatchaman and the team beat back one|unknown foe after another, but the truth|of Operation Dark Inferno still|eluded them.
+363	1	Then at last they found the location of|Galactor's headquarters, and set out for|Cross Karakoram in the Himalayas.
+363	2	But a fearsome army of androids|lay in wait on their path!
+364	0	At last, the Science Ninja Team destroyed|their archenemy Galactor! But they had|no way of knowing... the true purpose|of Operation Dark Inferno!
+365	0	Casshan, the Neo-Human, fights alone to|free the people ruled by the Andro Army!|He heard rumours of a resistance group|said to be as strong as an army,
+365	1	and headed for a certain town. But what|awaited Casshan there was a vicious|armed gang calling itself Galactor!
+366	0	As if to confirm his fears, a band|of aliens bent on wiping out humanity|suddenly came flying to Earth!
+367	0	With the aliens defeated, a monster|named Astral Chameleon now|stood in Casshan's way!
+368	0	Casshan crushed one unknown foe after|another. At the same time, humanity|launched its plan to wipe out the Andro|Army with the secret weapon Sprazer!
+368	1	Casshan, too, was about to face|Braiking Boss in a final battle!
+369	0	At last, Casshan freed the people from|the Andro Army's rule! But he had|no way of knowing... the true purpose|of Operation Dark Inferno!
+370	0	Polimar of the Hurricane Fist wages fierce|battles with the gangs that plague the|land of Amehon! But his new enemy was|not human at all - an army of androids!
+371	0	Then Polimar, with the international|secret police, stormed the hideout of|the mysterious crime ring Galactor!
+372	0	Just as he had guessed, the villainous|star cluster Waldaster now came flying|from the far reaches of space!
+373	0	At last, Polimar defeated his strongest|foe, Astral Chameleon! But he had|no way of knowing... the true purpose|of Operation Dark Inferno!
+374	0	Tekkaman, the Space Knight, stands boldly|against the invasion of Waldaster! Now|he was hunting a monster who broke into|the Space Development Center for its
+374	1	Leap Drive research data: the mysterious|Astral Chameleon!
+375	0	And now, a mysterious android army|has challenged the Space Knights!
+376	0	As the mystery deepened, word came that|a gang calling itself Galactor was|attacking the city, and Tekkaman raced|to the scene with Pegas!
+377	0	And so Tekkaman and the Space Knights|took off into space to|meet Waldaster head-on!
+378	0	At last, Tekkaman drove back|Waldaster! But he had no way of|knowing... the true purpose|of Operation Dark Inferno!
