@@ -58,7 +58,7 @@ def main():
     print("translated Track 1: size %d, crc32 %s, md5 %s, sha1 %s" % sums(tgt))
     patch = make(src, tgt)
     assert vcdiff.apply(src, patch) == tgt, "patch does not reproduce the disc"
-    pname = "%s [English %s].xdelta" % (NAME, version)
+    pname = "Tatsunoko.Fight.Japan.Track.1.English.%s.xdelta" % version   # GitHub asset name
     open(os.path.join(out, pname), "wb").write(patch)
     print("patch %s: %.1f MB; applied to the Redump dump it gives the translated disc" % (pname, len(patch) / 1e6))
     shutil.copyfile(os.path.join(d, t1), os.path.join(out, "check_patched.bin"))   # for patcher tests

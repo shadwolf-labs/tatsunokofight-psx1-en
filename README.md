@@ -32,7 +32,7 @@ Team names of the Gatchaman PlayStation game; the rest are our own romanization.
 ## Patching
 
 The patch is for Track 1 of the Redump dump of *Tatsunoko Fight (Japan)*. Apply
-`Tatsunoko Fight (Japan) (Track 1) [English v1.0].xdelta` to `Tatsunoko Fight (Japan) (Track 1).bin` with
+`Tatsunoko.Fight.Japan.Track.1.English.v1.0.xdelta` to `Tatsunoko Fight (Japan) (Track 1).bin` with
 [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher) or xdelta3. Track 2 (audio) and the `.cue` stay
 as they are; keep the patched file's name as it was (or edit the `.cue` to match). The patch refuses a file that
 is not the right dump. Tested with Delta Patcher.
