@@ -68,7 +68,8 @@ Reports are welcome in [Issues](../../issues).
 The tools in [`tools/`](tools/) rebuild the translation from your own copy of the game (Python 3, Pillow, numpy).
 No game data is included in this repository. Put the Redump `.bin`/`.cue` in the project folder, extract the disc
 with `python -I tools/disc.py extract "Tatsunoko Fight (Japan) (Track 1).bin" work/disc` and its archive with
-`python -X utf8 -I tools/fgt.py split`, then `python -X utf8 tools/build.py NAME` writes `test_NAME/`, and
+`python -X utf8 -I tools/fgt.py split`, index its pictures with `python -X utf8 tools/layouts.py`, then
+`python -X utf8 tools/build.py NAME` writes `test_NAME/`, and
 `python -X utf8 tools/release.py VERSION` makes the patch. The English script is in [`script/`](script/)
 (English only: the Japanese is the game's own text). [`NOTES.md`](NOTES.md) describes the game's formats and the
 techniques used.

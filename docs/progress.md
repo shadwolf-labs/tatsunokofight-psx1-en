@@ -116,3 +116,10 @@ tests to reach later scenes.
   empty); release v1.0 with the patch (downloaded back: identical). README with title screenshots (screenshots/).
 - Kept out of git: disc files, work/, captures/, test discs, save states, script/ja/ and the script xlsx.
 Next (only if the user wants): fixes from player reports -> v1.1 with tools/release.py.
+
+## 2026-12-12 - Clean-up after 1.0 (user asked)
+Deleted: captures/, test_tv6, the patched-disc check copy, work/raw (movie copies), work/audio (speech-to-text
+runs), picture renders and memory dumps. Kept: original disc, work/disc + work/fgt + work/layout (the build needs
+them; work/layout regenerated with tools/layouts.py - README now lists that step), work/release (the 1.0 patch),
+work/xaids.txt + voice_todo.txt. Checked: a fresh build is byte-identical to 1.0 (Track 1 sha1 8967e317...).
+tools/export_script.py needs work/audio/merged.tsv (deleted): the exported xlsx is up to date.
