@@ -106,3 +106,13 @@ deleted (only test_tv6 kept). Still open from before: names in DECISIONS.md, sta
 Next: review round 1 with the states in
 captures/review_tv6 (cutscenes first: MA02 + Volter opening, then dialogue/VS/fight); a way to win fights in
 tests to reach later scenes.
+
+## 2026-12-12 - Version 1.0 released (user: "call it v1.0 and publish")
+- Release disc = test_tv6 byte for byte (Track 1 sha1 8967e317...; Track 2 unchanged). Original Track 1 matches
+  the Redump DAT (libretro-database; redump.org itself was unreachable).
+- tools/release.py (from Cosmowarrior Zero) + tools/vcdiff.py: patch 1.5 MB, checked by applying it (own
+  reader) and with the real Delta Patcher (patched copy identical; its window did not close by itself).
+- Git started (user shadwolf-labs), pushed to github.com/shadwolf-labs/tatsunokofight-psx1-en (public, was
+  empty); release v1.0 with the patch (downloaded back: identical). README with title screenshots (screenshots/).
+- Kept out of git: disc files, work/, captures/, test discs, save states, script/ja/ and the script xlsx.
+Next (only if the user wants): fixes from player reports -> v1.1 with tools/release.py.
