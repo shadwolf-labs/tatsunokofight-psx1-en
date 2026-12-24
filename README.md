@@ -3,6 +3,8 @@
 An English fan translation of *Tatsunoko Fight* (タツノコファイト, Takara / Tatsunoko Production, 2000, SLPS-02939)
 for the Sony PlayStation, by **shadwolf-labs**.
 
+**Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0** (12 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
