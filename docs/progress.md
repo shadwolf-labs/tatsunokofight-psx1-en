@@ -123,3 +123,8 @@ runs), picture renders and memory dumps. Kept: original disc, work/disc + work/f
 them; work/layout regenerated with tools/layouts.py - README now lists that step), work/release (the 1.0 patch),
 work/xaids.txt + voice_todo.txt. Checked: a fresh build is byte-identical to 1.0 (Track 1 sha1 8967e317...).
 tools/export_script.py needs work/audio/merged.tsv (deleted): the exported xlsx is up to date.
+
+## 2026-12-12 - Playable 1.0 disc rebuilt (user asked)
+- "Tatsunoko Fight (English v1.0)/" = original Track 1 + the released 1.0 patch (applied with tools/vcdiff.py),
+  plus the unchanged Track 2 and .cue. Checked: Track 1 SHA-1 8967e317... / MD5 476d5ccd... = the 1.0 release
+  values in README; Track 2 SHA-1 bd1fde88... unchanged. Not in git (.bin/.cue are ignored).
